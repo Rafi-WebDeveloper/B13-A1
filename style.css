@@ -128,3 +128,65 @@ span {
   border: white 1px solid;
 }
 
+/* Notes Section */
+.notes {
+  padding: 48px 120px;
+}
+.notes-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.notes-heading h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.notes-heading p {
+  font-size: 16px;
+  line-height: 20px;
+  margin-bottom: 44px;
+  color: #627382;
+}
+.note-grids {
+  display: flex;
+  gap: 24px;
+}
+.note-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  max-width: 322px;
+  height: 300px;
+  padding: 24px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.09);
+}
+.note-content:hover {
+  transform: scale(1.05);
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.09);
+}
+.note-content .note-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f95555;
+  border-radius: 50%;
+}
+.note-content h1 {
+  font-size: 24px;
+  font-weight: 600px;
+}
+.note-content p {
+  font-size: 16px;
+  line-height: 20px;
+  color: #627382;
+}
+
+
+
